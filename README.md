@@ -22,8 +22,20 @@ I'm a Cybersecurity student building practical skills in information security, L
 
 ## 📂 Projects
 
-My practical cybersecurity projects will be documented here as I learn and grow.
+### 1. Linux Security Baseline Audit
 
+- **Operating System:** Arch Linux
+- **Project Type:** Defensive Security Assessment
+- **Tools:** UFW, Fail2Ban, systemd, Linux terminal
+
+**What I did:**
+- Reviewed firewall configuration.
+- Examined running system services.
+- Assessed Fail2Ban status.
+- Inspected network listening ports.
+- Documented security observations and recommendations.
+
+[View Full Audit Report](Linux-Security-Audit/audit-report.md)
 ## 🎯 My Goal
 
 To become a skilled cybersecurity professional through continuous learning and hands-on practice.
